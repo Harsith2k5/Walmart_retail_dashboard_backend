@@ -1,0 +1,12 @@
+flask
+flask-cors
+requests
+pandas
+numpy
+feedparser
+pytrends
+textblob
+google-search-results
+google-api-python-client
+openai
+gunicorn
