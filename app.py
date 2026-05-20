@@ -18,6 +18,7 @@ app = Flask(__name__)
 allowed_origins = [
     "http://127.0.0.1:5500",            # VS Code Live Server (Local testing)
     "http://127.0.0.1:5501",
+    "https://walmart-retail-frontend.vercel.app",
     "http://localhost:3000",            # Standard Node/React local port
     "http://localhost:8000",            # Standard Python local port
     "https://your-frontend-site.com"    # REPLACE THIS with your actual live frontend URL later (Vercel, GitHub Pages, etc.)
